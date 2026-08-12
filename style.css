@@ -1,0 +1,145 @@
+/* RESET E DEFINIÇÕES ACESSÍVEIS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    /* Paleta de alto contraste para acessibilidade */
+    --bg-color: #f4f6f9;
+    --text-color: #111111;
+    --primary-color: #0d3b66;
+    --secondary-color: #005f73;
+    --accent-color: #f4a261;
+    --card-bg: #ffffff;
+    --border-color: #d1d5db;
+    --focus-ring: #2a9d8f;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif; /* Fonte sem serifa de fácil leitura */
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.7;
+    font-size: 1.125rem; /* ~18px para facilitar a leitura */
+}
+
+/* ESTRUTURA E CONTAINER */
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* CABEÇALHO */
+.site-header {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    padding: 40px 0;
+    text-align: center;
+    border-bottom: 5px solid var(--accent-color);
+}
+
+.school-tag {
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    font-size: 0.9rem;
+    font-weight: bold;
+    color: var(--accent-color);
+    margin-bottom: 8px;
+}
+
+.site-header h1 {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+}
+
+.author {
+    font-size: 1.1rem;
+}
+
+/* CARDS DE CONTEÚDO */
+.card {
+    background-color: var(--card-bg);
+    border: 2px solid var(--border-color);
+    border-radius: 8px;
+    padding: 30px;
+    margin-top: 30px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+h2 {
+    color: var(--primary-color);
+    font-size: 1.75rem;
+    margin-bottom: 20px;
+    border-bottom: 3px solid var(--secondary-color);
+    padding-bottom: 8px;
+}
+
+h3 {
+    color: var(--secondary-color);
+    font-size: 1.4rem;
+    margin-top: 25px;
+    margin-bottom: 12px;
+}
+
+/* INTRODUÇÃO (OPINIÃO DO ALUNO) */
+.user-opinion {
+    font-style: italic;
+    background-color: #eef4f8;
+    border-left: 6px solid var(--secondary-color);
+    padding: 20px;
+    border-radius: 4px;
+    font-size: 1.2rem;
+}
+
+/* IMAGEM RESPONSIVA */
+.image-wrapper {
+    margin: 25px 0;
+    text-align: center;
+}
+
+.image-wrapper img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    border: 2px solid var(--border-color);
+}
+
+/* GLOSSÁRIO */
+.glossary-list dt {
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: var(--primary-color);
+    margin-top: 20px;
+}
+
+.glossary-list dd {
+    margin-left: 0;
+    margin-bottom: 15px;
+}
+
+.glossary-list a {
+    color: var(--secondary-color);
+    font-weight: bold;
+    text-decoration: underline;
+    display: inline-block;
+    margin-top: 5px;
+}
+
+.glossary-list a:hover,
+.glossary-list a:focus {
+    color: var(--primary-color);
+    background-color: var(--accent-color);
+    outline: none;
+}
+
+/* RODAPÉ */
+.site-footer {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    text-align: center;
+    padding: 25px 0;
+    margin-top: 50px;
+}
